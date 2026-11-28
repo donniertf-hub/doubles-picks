@@ -6661,7 +6661,7 @@
    "kickoff": "2026-11-28T18:30:00Z",
    "odds": 1.3,
    "in_picks": true,
-   "result": null,
+   "result": "won",
    "note": "bookmaker price, not Betfair"
   },
   {
@@ -6693,7 +6693,7 @@
    "kickoff": "2026-11-28T12:00:00Z",
    "odds": 1.4,
    "in_picks": true,
-   "result": null,
+   "result": "won",
    "note": "bookmaker price, not Betfair; goals figures are home/away splits"
   },
   {
@@ -6821,7 +6821,7 @@
    "kickoff": "2026-11-28T20:00:00Z",
    "odds": 1.14,
    "in_picks": false,
-   "result": null
+   "result": "lost"
   },
   {
    "date": "2026-11-28",
@@ -6852,7 +6852,7 @@
    "kickoff": "2026-11-28T17:45:00Z",
    "odds": 1.22,
    "in_picks": false,
-   "result": null
+   "result": "won"
   },
   {
    "date": "2026-11-28",
@@ -6883,7 +6883,7 @@
    "kickoff": "2026-11-28T19:45:00Z",
    "odds": 1.3,
    "in_picks": false,
-   "result": null
+   "result": "won"
   },
   {
    "date": "2026-11-28",
@@ -6914,7 +6914,7 @@
    "kickoff": "2026-11-28T12:00:00Z",
    "odds": 1.36,
    "in_picks": true,
-   "result": null
+   "result": "won"
   },
   {
    "date": "2026-11-28",
@@ -6945,7 +6945,7 @@
    "kickoff": "2026-11-28T17:30:00Z",
    "odds": 1.45,
    "in_picks": true,
-   "result": null
+   "result": "won"
   },
   {
    "date": "2026-11-28",
@@ -6963,6 +6963,138 @@
    "runner": "Salford",
    "kickoff": "2026-11-28T15:00:00Z",
    "odds": 1.44,
+   "in_picks": true,
+   "result": "lost"
+  },
+  {
+   "date": "2026-11-29",
+   "track": "confidence",
+   "confidence": 81,
+   "gap": -1.6,
+   "league": "Italy Serie A",
+   "league_goals": null,
+   "played": null,
+   "scored": null,
+   "conceded": null,
+   "over25": null,
+   "event": "Roma vs Monza",
+   "market": "Match Odds",
+   "runner": "Roma",
+   "kickoff": "2026-11-29T17:00:00Z",
+   "odds": 1.21,
+   "in_picks": false,
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "track": "confidence",
+   "confidence": 80,
+   "gap": 0.0,
+   "league": "Turkey Super Lig",
+   "league_goals": null,
+   "played": null,
+   "scored": null,
+   "conceded": null,
+   "over25": null,
+   "event": "Fenerbahce vs Erzurumspor",
+   "market": "Match Odds",
+   "runner": "Fenerbahce",
+   "kickoff": "2026-11-29T16:00:00Z",
+   "odds": 1.25,
+   "in_picks": false,
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "track": "confidence",
+   "confidence": 66,
+   "gap": 3.5,
+   "league": "Spain La Liga 2",
+   "league_goals": null,
+   "played": [
+    15,
+    15
+   ],
+   "scored": [
+    1.93,
+    1.07
+   ],
+   "conceded": [
+    0.87,
+    1.27
+   ],
+   "over25": null,
+   "event": "Almeria vs Gijon",
+   "market": "Match Odds",
+   "runner": "Almeria",
+   "kickoff": "2026-11-29T20:00:00Z",
+   "odds": 1.6,
+   "in_picks": true,
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "track": "confidence",
+   "confidence": 75,
+   "gap": 5.6,
+   "league": "Turkey Super Lig",
+   "league_goals": null,
+   "played": null,
+   "scored": null,
+   "conceded": null,
+   "over25": null,
+   "event": "Eyupspor vs Basaksehir",
+   "market": "Match Odds",
+   "runner": "Basaksehir",
+   "kickoff": "2026-11-29T13:00:00Z",
+   "odds": 1.44,
+   "in_picks": true,
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "track": "confidence",
+   "confidence": 74,
+   "gap": 9.9,
+   "league": "Spain La Liga 2",
+   "league_goals": null,
+   "played": [
+    14,
+    15
+   ],
+   "scored": [
+    1.57,
+    0.8
+   ],
+   "conceded": [
+    1.07,
+    2.33
+   ],
+   "over25": null,
+   "event": "Granada vs Ceuta",
+   "market": "Match Odds",
+   "runner": "Granada",
+   "kickoff": "2026-11-29T13:00:00Z",
+   "odds": 1.56,
+   "in_picks": true,
+   "result": null
+  },
+  {
+   "date": "2026-11-29",
+   "track": "confidence",
+   "confidence": 73,
+   "gap": -1.1,
+   "league": "USA NFL",
+   "league_goals": null,
+   "played": null,
+   "scored": null,
+   "conceded": null,
+   "over25": null,
+   "event": "Ravens vs Texans",
+   "market": "Moneyline",
+   "runner": "Texans",
+   "kickoff": "2026-11-29T18:00:00Z",
+   "odds": 1.35,
    "in_picks": true,
    "result": null
   }
