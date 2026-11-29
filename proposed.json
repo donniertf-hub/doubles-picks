@@ -1,79 +1,75 @@
 {
-  "generated": "2026-11-28T22:44:12Z",
+  "generated": "2026-11-29T22:41:18Z",
+  "day": "2026-11-30",
   "doubles": [
     {
-      "id": "2026-11-29-a",
+      "id": "2026-11-30-a",
       "tier": 1,
       "legs": [
         {
           "sport": "football",
-          "country": "Spain",
-          "league": "La Liga 2",
-          "event": "Granada vs Ceuta",
+          "country": "Russia",
+          "league": "Premier League",
+          "event": "Fakel vs Spartak",
           "market": "Match Odds",
-          "runner": "Granada",
-          "kickoff": "2026-11-29T13:00:00Z",
-          "confidence": 74,
-          "odds_seen": 1.56,
-          "min_odds": 1.4,
+          "runner": "Spartak",
+          "kickoff": "2026-11-30T16:30:00Z",
+          "confidence": 71,
+          "odds_seen": 1.51,
+          "min_odds": 1.35,
           "track": "confidence"
         },
         {
-          "sport": "american football",
-          "country": "USA",
-          "league": "NFL",
-          "event": "Ravens vs Texans",
-          "market": [
-            "Moneyline",
-            "Money Line",
-            "Match Odds"
-          ],
-          "runner": "Texans",
-          "kickoff": "2026-11-29T18:00:00Z",
-          "confidence": 73,
-          "odds_seen": 1.35,
-          "min_odds": 1.21,
+          "sport": "football",
+          "country": "Portugal",
+          "league": "Primeira Liga",
+          "event": "Casa Pia vs Braga",
+          "market": "Match Odds",
+          "runner": "Braga",
+          "kickoff": "2026-11-30T20:15:00Z",
+          "confidence": 72,
+          "odds_seen": 1.42,
+          "min_odds": 1.27,
           "track": "confidence"
         }
       ]
     },
     {
-      "id": "2026-11-29-b",
+      "id": "2026-11-30-b",
       "tier": 2,
       "legs": [
         {
           "sport": "football",
-          "country": "Turkey",
-          "league": "Super Lig",
-          "event": "Eyupspor vs Basaksehir",
+          "country": "Italy",
+          "league": "Serie A",
+          "event": "Cagliari vs Milan",
           "market": "Match Odds",
-          "runner": "Basaksehir",
-          "kickoff": "2026-11-29T13:00:00Z",
-          "confidence": 75,
-          "odds_seen": 1.44,
-          "min_odds": 1.29,
+          "runner": "Milan",
+          "kickoff": "2026-11-30T19:45:00Z",
+          "confidence": 64,
+          "odds_seen": 1.7,
+          "min_odds": 1.53,
           "track": "confidence"
         },
         {
           "sport": "football",
-          "country": "Spain",
-          "league": "La Liga 2",
-          "event": "Almeria vs Gijon",
+          "country": "Italy",
+          "league": "Coppa Italia",
+          "event": "Inter vs Genoa",
           "market": "Match Odds",
-          "runner": "Almeria",
-          "kickoff": "2026-11-29T20:00:00Z",
-          "confidence": 66,
-          "odds_seen": 1.6,
-          "min_odds": 1.44,
+          "runner": "Inter",
+          "kickoff": "2026-12-01T20:00:00Z",
+          "confidence": 80,
+          "odds_seen": 1.21,
+          "min_odds": 1.08,
           "track": "confidence"
         }
       ]
     }
   ],
   "singles": [],
-  "note": "One Tier 1 double and one Tier 2 double. candidates.json (3 Nov) and bot_status.json (6 Nov) are out of date; prices are bookmaker prices, not Betfair.",
   "hold": [
     "2026-11-02-b"
   ],
-  "day": "2026-11-29"
+  "note": "candidates.json (3 Nov) and bot_status.json (6 Nov) are out of date; prices are bookmaker prices, not Betfair."
 }

@@ -6983,7 +6983,7 @@
    "kickoff": "2026-11-29T17:00:00Z",
    "odds": 1.21,
    "in_picks": false,
-   "result": null
+   "result": "won"
   },
   {
    "date": "2026-11-29",
@@ -7002,7 +7002,7 @@
    "kickoff": "2026-11-29T16:00:00Z",
    "odds": 1.25,
    "in_picks": false,
-   "result": null
+   "result": "won"
   },
   {
    "date": "2026-11-29",
@@ -7030,7 +7030,7 @@
    "kickoff": "2026-11-29T20:00:00Z",
    "odds": 1.6,
    "in_picks": true,
-   "result": null
+   "result": "won"
   },
   {
    "date": "2026-11-29",
@@ -7049,7 +7049,7 @@
    "kickoff": "2026-11-29T13:00:00Z",
    "odds": 1.44,
    "in_picks": true,
-   "result": null
+   "result": "won"
   },
   {
    "date": "2026-11-29",
@@ -7077,7 +7077,7 @@
    "kickoff": "2026-11-29T13:00:00Z",
    "odds": 1.56,
    "in_picks": true,
-   "result": null
+   "result": "won"
   },
   {
    "date": "2026-11-29",
@@ -7095,6 +7095,165 @@
    "runner": "Texans",
    "kickoff": "2026-11-29T18:00:00Z",
    "odds": 1.35,
+   "in_picks": true,
+   "result": "won"
+  },
+  {
+   "date": "2026-11-30",
+   "track": "confidence",
+   "confidence": 85,
+   "gap": -0.5,
+   "league": "Portugal Primeira Liga",
+   "league_goals": null,
+   "played": [
+    11,
+    11
+   ],
+   "scored": [
+    2.73,
+    1.36
+   ],
+   "conceded": [
+    0.91,
+    1.27
+   ],
+   "over25": null,
+   "event": "Benfica vs Famalicao",
+   "market": "Match Odds",
+   "runner": "Benfica",
+   "kickoff": "2026-11-30T20:15:00Z",
+   "odds": 1.17,
+   "in_picks": false,
+   "result": null
+  },
+  {
+   "date": "2026-11-30",
+   "track": "confidence",
+   "confidence": 80,
+   "gap": -2.6,
+   "league": "Italy Coppa Italia",
+   "league_goals": null,
+   "played": null,
+   "scored": null,
+   "conceded": null,
+   "over25": null,
+   "event": "Inter vs Genoa",
+   "market": "Match Odds",
+   "runner": "Inter",
+   "kickoff": "2026-12-01T20:00:00Z",
+   "odds": 1.21,
+   "in_picks": true,
+   "result": null
+  },
+  {
+   "date": "2026-11-30",
+   "track": "confidence",
+   "confidence": 72,
+   "gap": 1.6,
+   "league": "Portugal Primeira Liga",
+   "league_goals": null,
+   "played": [
+    11,
+    11
+   ],
+   "scored": [
+    0.55,
+    null
+   ],
+   "conceded": [
+    1.82,
+    null
+   ],
+   "over25": null,
+   "event": "Casa Pia vs Braga",
+   "market": "Match Odds",
+   "runner": "Braga",
+   "kickoff": "2026-11-30T20:15:00Z",
+   "odds": 1.42,
+   "in_picks": true,
+   "result": null
+  },
+  {
+   "date": "2026-11-30",
+   "track": "confidence",
+   "confidence": 71,
+   "gap": 4.8,
+   "league": "Russia Premier League",
+   "league_goals": null,
+   "played": [
+    15,
+    15
+   ],
+   "scored": [
+    0.73,
+    1.87
+   ],
+   "conceded": [
+    1.53,
+    0.8
+   ],
+   "over25": null,
+   "event": "Fakel vs Spartak",
+   "market": "Match Odds",
+   "runner": "Spartak",
+   "kickoff": "2026-11-30T16:30:00Z",
+   "odds": 1.51,
+   "in_picks": true,
+   "result": null
+  },
+  {
+   "date": "2026-11-30",
+   "track": "confidence",
+   "confidence": 70,
+   "gap": 3.3,
+   "league": "Spain La Liga",
+   "league_goals": null,
+   "played": [
+    13,
+    13
+   ],
+   "scored": [
+    1.08,
+    0.62
+   ],
+   "conceded": [
+    1.08,
+    1.62
+   ],
+   "over25": null,
+   "event": "Espanyol vs Getafe",
+   "market": "Over/Under 2.5 Goals",
+   "runner": "Under 2.5",
+   "kickoff": "2026-11-30T20:00:00Z",
+   "odds": 1.5,
+   "in_picks": false,
+   "result": null
+  },
+  {
+   "date": "2026-11-30",
+   "track": "confidence",
+   "confidence": 64,
+   "gap": 5.2,
+   "league": "Italy Serie A",
+   "league_goals": null,
+   "played": [
+    null,
+    12
+   ],
+   "scored": [
+    null,
+    2.33
+   ],
+   "conceded": [
+    null,
+    1.17
+   ],
+   "over25": null,
+   "event": "Cagliari vs Milan",
+   "market": "Match Odds",
+   "runner": "Milan",
+   "kickoff": "2026-11-30T19:45:00Z",
+   "odds": 1.7,
    "in_picks": true,
    "result": null
   }
