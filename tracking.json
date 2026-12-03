@@ -7302,7 +7302,7 @@
    "kickoff": "2026-12-01T20:00:00Z",
    "odds": 1.34,
    "in_picks": true,
-   "result": null
+   "result": "won"
   },
   {
    "date": "2026-12-01",
@@ -7499,6 +7499,130 @@
    "runner": "Osasuna",
    "kickoff": "2026-12-03T20:00:00Z",
    "odds": 1.47,
+   "in_picks": false,
+   "result": null
+  },
+  {
+   "date": "2026-12-04",
+   "track": "confidence",
+   "confidence": 66,
+   "gap": -3.0,
+   "league": "France Ligue 1",
+   "league_goals": null,
+   "played": [
+    12,
+    12
+   ],
+   "scored": [
+    1.58,
+    2.25
+   ],
+   "conceded": [
+    1.42,
+    1.0
+   ],
+   "over25": [
+    null,
+    null
+   ],
+   "event": "Toulouse vs PSG",
+   "market": "Match Odds",
+   "runner": "PSG",
+   "kickoff": "2026-12-04T19:45:00Z",
+   "odds": 1.45,
+   "in_picks": false,
+   "result": null
+  },
+  {
+   "date": "2026-12-04",
+   "track": "confidence",
+   "confidence": 67,
+   "gap": 2.5,
+   "league": "Czech Republic First League",
+   "league_goals": null,
+   "played": [
+    null,
+    null
+   ],
+   "scored": [
+    null,
+    null
+   ],
+   "conceded": [
+    null,
+    null
+   ],
+   "over25": [
+    null,
+    null
+   ],
+   "event": "Pardubice vs Slavia Prague",
+   "market": "Match Odds",
+   "runner": "Slavia Prague",
+   "kickoff": "2026-12-04T16:00:00Z",
+   "odds": 1.55,
+   "in_picks": false,
+   "result": null
+  },
+  {
+   "date": "2026-12-04",
+   "track": "confidence",
+   "confidence": 84,
+   "gap": 0.7,
+   "league": "Germany Bundesliga",
+   "league_goals": null,
+   "played": [
+    null,
+    null
+   ],
+   "scored": [
+    null,
+    null
+   ],
+   "conceded": [
+    null,
+    null
+   ],
+   "over25": [
+    null,
+    null
+   ],
+   "event": "Bayern Munich vs Paderborn",
+   "market": "Over/Under 2.5 Goals",
+   "runner": "Over 2.5",
+   "kickoff": "2026-12-04T19:30:00Z",
+   "odds": 1.2,
+   "in_picks": false,
+   "result": null
+  },
+  {
+   "date": "2026-12-04",
+   "track": "confidence",
+   "confidence": 66,
+   "gap": -3.4,
+   "league": "France Ligue 1",
+   "league_goals": null,
+   "played": [
+    12,
+    12
+   ],
+   "scored": [
+    1.58,
+    2.25
+   ],
+   "conceded": [
+    1.42,
+    1.0
+   ],
+   "over25": [
+    null,
+    null
+   ],
+   "event": "Toulouse vs PSG",
+   "market": "Over/Under 2.5 Goals",
+   "runner": "Over 2.5",
+   "kickoff": "2026-12-04T19:45:00Z",
+   "odds": 1.44,
    "in_picks": false,
    "result": null
   }
