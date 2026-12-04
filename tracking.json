@@ -7424,7 +7424,7 @@
    "kickoff": "2026-12-03T17:30:00Z",
    "odds": 1.21,
    "in_picks": false,
-   "result": null
+   "result": "won"
   },
   {
    "date": "2026-12-03",
@@ -7531,7 +7531,7 @@
    "kickoff": "2026-12-04T19:45:00Z",
    "odds": 1.45,
    "in_picks": false,
-   "result": null
+   "result": "won"
   },
   {
    "date": "2026-12-04",
@@ -7562,7 +7562,7 @@
    "kickoff": "2026-12-04T16:00:00Z",
    "odds": 1.55,
    "in_picks": false,
-   "result": null
+   "result": "won"
   },
   {
    "date": "2026-12-04",
@@ -7593,7 +7593,7 @@
    "kickoff": "2026-12-04T19:30:00Z",
    "odds": 1.2,
    "in_picks": false,
-   "result": null
+   "result": "lost"
   },
   {
    "date": "2026-12-04",
@@ -7623,6 +7623,120 @@
    "runner": "Over 2.5",
    "kickoff": "2026-12-04T19:45:00Z",
    "odds": 1.44,
+   "in_picks": false,
+   "result": "lost"
+  },
+  {
+   "date": "2026-12-05",
+   "track": "confidence",
+   "confidence": 72,
+   "gap": 3.0,
+   "league": "England Premier League",
+   "league_goals": null,
+   "played": null,
+   "scored": null,
+   "conceded": null,
+   "over25": null,
+   "event": "Leeds vs Ipswich",
+   "market": "Match Odds",
+   "runner": "Leeds",
+   "kickoff": "2026-12-05T15:00:00Z",
+   "odds": 1.45,
+   "in_picks": true,
+   "result": null
+  },
+  {
+   "date": "2026-12-05",
+   "track": "confidence",
+   "confidence": 74,
+   "gap": 4.6,
+   "league": "Portugal Primeira Liga",
+   "league_goals": null,
+   "played": null,
+   "scored": null,
+   "conceded": null,
+   "over25": null,
+   "event": "Santa Clara vs Porto",
+   "market": "Match Odds",
+   "runner": "Porto",
+   "kickoff": "2026-12-05T18:00:00Z",
+   "odds": 1.44,
+   "in_picks": true,
+   "result": null
+  },
+  {
+   "date": "2026-12-05",
+   "track": "confidence",
+   "confidence": 70,
+   "gap": 2.0,
+   "league": "France Ligue 1",
+   "league_goals": null,
+   "played": null,
+   "scored": null,
+   "conceded": null,
+   "over25": null,
+   "event": "Lille vs Auxerre",
+   "market": "Match Odds",
+   "runner": "Lille",
+   "kickoff": "2026-12-05T16:15:00Z",
+   "odds": 1.47,
+   "in_picks": true,
+   "result": null
+  },
+  {
+   "date": "2026-12-05",
+   "track": "confidence",
+   "confidence": 71,
+   "gap": 3.0,
+   "league": "France Ligue 1",
+   "league_goals": null,
+   "played": null,
+   "scored": null,
+   "conceded": null,
+   "over25": null,
+   "event": "Paris FC vs Le Mans",
+   "market": "Match Odds",
+   "runner": "Paris FC",
+   "kickoff": "2026-12-05T19:45:00Z",
+   "odds": 1.47,
+   "in_picks": true,
+   "result": null
+  },
+  {
+   "date": "2026-12-05",
+   "track": "confidence",
+   "confidence": 77,
+   "gap": 2.4,
+   "league": "France Ligue 1",
+   "league_goals": null,
+   "played": null,
+   "scored": null,
+   "conceded": null,
+   "over25": null,
+   "event": "Lens vs Le Havre",
+   "market": "Match Odds",
+   "runner": "Lens",
+   "kickoff": "2026-12-05T19:45:00Z",
+   "odds": 1.34,
+   "in_picks": false,
+   "result": null
+  },
+  {
+   "date": "2026-12-05",
+   "track": "confidence",
+   "confidence": 76,
+   "gap": -2.1,
+   "league": "France Ligue 1",
+   "league_goals": null,
+   "played": null,
+   "scored": null,
+   "conceded": null,
+   "over25": null,
+   "event": "Monaco vs Angers",
+   "market": "Match Odds",
+   "runner": "Monaco",
+   "kickoff": "2026-12-05T19:45:00Z",
+   "odds": 1.28,
    "in_picks": false,
    "result": null
   }
