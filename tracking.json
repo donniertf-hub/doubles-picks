@@ -7739,6 +7739,28 @@
    "odds": 1.28,
    "in_picks": false,
    "result": null
+  },
+  {
+   "date": "2026-12-05",
+   "track": "confidence",
+   "confidence": 74,
+   "gap": 3.6,
+   "league": "Switzerland Super League",
+   "league_goals": null,
+   "played": null,
+   "scored": null,
+   "conceded": null,
+   "over25": [
+    87,
+    93
+   ],
+   "event": "Zurich vs Lugano",
+   "market": "Over/Under 2.5 Goals",
+   "runner": "Over 2.5",
+   "kickoff": "2026-12-05T19:30:00Z",
+   "odds": 1.42,
+   "in_picks": false,
+   "result": null
   }
  ]
 }
