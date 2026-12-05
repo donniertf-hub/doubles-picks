@@ -7443,7 +7443,7 @@
    "kickoff": "2026-12-03T20:00:00Z",
    "odds": 1.32,
    "in_picks": false,
-   "result": null
+   "result": "won"
   },
   {
    "date": "2026-12-03",
@@ -7462,7 +7462,7 @@
    "kickoff": "2026-12-03T18:00:00Z",
    "odds": 1.3,
    "in_picks": false,
-   "result": null
+   "result": "won"
   },
   {
    "date": "2026-12-03",
@@ -7481,7 +7481,7 @@
    "kickoff": "2026-12-03T18:00:00Z",
    "odds": 1.62,
    "in_picks": false,
-   "result": null
+   "result": "lost"
   },
   {
    "date": "2026-12-03",
@@ -7500,7 +7500,7 @@
    "kickoff": "2026-12-03T20:00:00Z",
    "odds": 1.47,
    "in_picks": false,
-   "result": null
+   "result": "won"
   },
   {
    "date": "2026-12-04",
@@ -7643,7 +7643,7 @@
    "kickoff": "2026-12-05T15:00:00Z",
    "odds": 1.45,
    "in_picks": true,
-   "result": null
+   "result": "won"
   },
   {
    "date": "2026-12-05",
@@ -7662,7 +7662,7 @@
    "kickoff": "2026-12-05T18:00:00Z",
    "odds": 1.44,
    "in_picks": true,
-   "result": null
+   "result": "lost"
   },
   {
    "date": "2026-12-05",
@@ -7681,7 +7681,7 @@
    "kickoff": "2026-12-05T16:15:00Z",
    "odds": 1.47,
    "in_picks": true,
-   "result": null
+   "result": "lost"
   },
   {
    "date": "2026-12-05",
@@ -7700,7 +7700,7 @@
    "kickoff": "2026-12-05T19:45:00Z",
    "odds": 1.47,
    "in_picks": true,
-   "result": null
+   "result": "lost"
   },
   {
    "date": "2026-12-05",
@@ -7719,7 +7719,7 @@
    "kickoff": "2026-12-05T19:45:00Z",
    "odds": 1.34,
    "in_picks": false,
-   "result": null
+   "result": "lost"
   },
   {
    "date": "2026-12-05",
@@ -7738,7 +7738,7 @@
    "kickoff": "2026-12-05T19:45:00Z",
    "odds": 1.28,
    "in_picks": false,
-   "result": null
+   "result": "won"
   },
   {
    "date": "2026-12-05",
@@ -7760,6 +7760,192 @@
    "kickoff": "2026-12-05T19:30:00Z",
    "odds": 1.42,
    "in_picks": false,
+   "result": "lost"
+  },
+  {
+   "date": "2026-12-06",
+   "track": "confidence",
+   "confidence": 78,
+   "gap": -0.1,
+   "league": "Turkey Super Lig",
+   "league_goals": null,
+   "played": [
+    13,
+    13
+   ],
+   "scored": [
+    2.15,
+    1.15
+   ],
+   "conceded": [
+    1.15,
+    2.23
+   ],
+   "over25": [
+    null,
+    null
+   ],
+   "event": "Besiktas vs Samsunspor",
+   "market": "Match Odds",
+   "runner": "Besiktas",
+   "kickoff": "2026-12-06T13:00:00Z",
+   "odds": 1.28,
+   "in_picks": false,
+   "result": null
+  },
+  {
+   "date": "2026-12-06",
+   "track": "confidence",
+   "confidence": 74,
+   "gap": 2.6,
+   "league": "Turkey Super Lig",
+   "league_goals": null,
+   "played": [
+    13,
+    13
+   ],
+   "scored": [
+    2.15,
+    1.77
+   ],
+   "conceded": [
+    0.62,
+    2.0
+   ],
+   "over25": [
+    null,
+    null
+   ],
+   "event": "Trabzonspor vs Corum",
+   "market": "Match Odds",
+   "runner": "Trabzonspor",
+   "kickoff": "2026-12-06T16:00:00Z",
+   "odds": 1.4,
+   "in_picks": true,
+   "result": null
+  },
+  {
+   "date": "2026-12-06",
+   "track": "confidence",
+   "confidence": 72,
+   "gap": 4.0,
+   "league": "Turkey Super Lig",
+   "league_goals": null,
+   "played": [
+    13,
+    13
+   ],
+   "scored": [
+    1.08,
+    0.31
+   ],
+   "conceded": [
+    1.85,
+    2.77
+   ],
+   "over25": [
+    null,
+    null
+   ],
+   "event": "Genclerbirligi vs Eyupspor",
+   "market": "Match Odds",
+   "runner": "Genclerbirligi",
+   "kickoff": "2026-12-06T13:00:00Z",
+   "odds": 1.47,
+   "in_picks": true,
+   "result": null
+  },
+  {
+   "date": "2026-12-06",
+   "track": "confidence",
+   "confidence": 70,
+   "gap": 7.9,
+   "league": "Germany Bundesliga",
+   "league_goals": null,
+   "played": [
+    11,
+    11
+   ],
+   "scored": [
+    null,
+    null
+   ],
+   "conceded": [
+    null,
+    null
+   ],
+   "over25": [
+    null,
+    null
+   ],
+   "event": "Schalke vs Dortmund",
+   "market": "Match Odds",
+   "runner": "Dortmund",
+   "kickoff": "2026-12-06T14:30:00Z",
+   "odds": 1.61,
+   "in_picks": true,
+   "result": null
+  },
+  {
+   "date": "2026-12-06",
+   "track": "confidence",
+   "confidence": 70,
+   "gap": 1.0,
+   "league": "Spain La Liga",
+   "league_goals": null,
+   "played": [
+    14,
+    14
+   ],
+   "scored": [
+    1.57,
+    0.86
+   ],
+   "conceded": [
+    1.57,
+    2.0
+   ],
+   "over25": [
+    null,
+    null
+   ],
+   "event": "Sevilla vs Malaga",
+   "market": "Match Odds",
+   "runner": "Sevilla",
+   "kickoff": "2026-12-07T20:00:00Z",
+   "odds": 1.45,
+   "in_picks": true,
+   "result": null
+  },
+  {
+   "date": "2026-12-06",
+   "track": "confidence",
+   "confidence": 55,
+   "gap": 6.2,
+   "league": "Italy Serie A",
+   "league_goals": null,
+   "played": [
+    13,
+    13
+   ],
+   "scored": [
+    2.31,
+    1.77
+   ],
+   "conceded": [
+    0.77,
+    1.92
+   ],
+   "over25": [
+    null,
+    null
+   ],
+   "event": "Lazio vs Atalanta",
+   "market": "Match Odds",
+   "runner": "Lazio",
+   "kickoff": "2026-12-06T14:00:00Z",
+   "odds": 2.05,
+   "in_picks": true,
    "result": null
   }
  ]

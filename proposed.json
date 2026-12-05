@@ -1,71 +1,91 @@
 {
- "generated": "2026-12-04T22:35:02Z",
- "day": "2026-12-05",
+ "generated": "2026-12-05T22:37:06Z",
+ "day": "2026-12-06",
  "doubles": [
   {
-   "id": "2026-12-05-a",
+   "id": "2026-12-06-a",
    "tier": 1,
    "legs": [
     {
      "sport": "football",
-     "country": "England",
-     "league": "Premier League",
-     "event": "Leeds vs Ipswich",
+     "country": "Turkey",
+     "league": "Super Lig",
+     "event": "Genclerbirligi vs Eyupspor",
      "market": "Match Odds",
-     "runner": "Leeds",
-     "kickoff": "2026-12-05T15:00:00Z",
+     "runner": "Genclerbirligi",
+     "kickoff": "2026-12-06T13:00:00Z",
      "confidence": 72,
-     "odds_seen": 1.45,
-     "min_odds": 1.3,
+     "odds_seen": 1.47,
+     "min_odds": 1.32,
      "track": "confidence"
     },
     {
      "sport": "football",
-     "country": "Portugal",
-     "league": "Primeira Liga",
-     "event": "Santa Clara vs Porto",
+     "country": "Turkey",
+     "league": "Super Lig",
+     "event": "Trabzonspor vs Corum",
      "market": "Match Odds",
-     "runner": "Porto",
-     "kickoff": "2026-12-05T18:00:00Z",
+     "runner": "Trabzonspor",
+     "kickoff": "2026-12-06T16:00:00Z",
      "confidence": 74,
-     "odds_seen": 1.44,
-     "min_odds": 1.29,
+     "odds_seen": 1.4,
+     "min_odds": 1.26,
      "track": "confidence"
     }
    ]
   },
   {
-   "id": "2026-12-05-b",
+   "id": "2026-12-06-b",
    "tier": 1,
    "legs": [
     {
      "sport": "football",
-     "country": "France",
-     "league": "Ligue 1",
-     "event": "Lille vs Auxerre",
+     "country": "Germany",
+     "league": "Bundesliga",
+     "event": "Schalke vs Dortmund",
      "market": "Match Odds",
-     "runner": "Lille",
-     "kickoff": "2026-12-05T16:15:00Z",
+     "runner": "Dortmund",
+     "kickoff": "2026-12-06T14:30:00Z",
      "confidence": 70,
-     "odds_seen": 1.47,
-     "min_odds": 1.32,
+     "odds_seen": 1.61,
+     "min_odds": 1.44,
      "track": "confidence"
     },
     {
      "sport": "football",
-     "country": "France",
-     "league": "Ligue 1",
-     "event": "Paris FC vs Le Mans",
+     "country": "Spain",
+     "league": "La Liga",
+     "event": "Sevilla vs Malaga",
      "market": "Match Odds",
-     "runner": "Paris FC",
-     "kickoff": "2026-12-05T19:45:00Z",
-     "confidence": 71,
-     "odds_seen": 1.47,
-     "min_odds": 1.32,
+     "runner": "Sevilla",
+     "kickoff": "2026-12-07T20:00:00Z",
+     "confidence": 70,
+     "odds_seen": 1.45,
+     "min_odds": 1.3,
      "track": "confidence"
     }
    ]
   }
  ],
- "singles": []
+ "singles": [
+  {
+   "id": "2026-12-06-s1",
+   "tier": 1,
+   "legs": [
+    {
+     "sport": "football",
+     "country": "Italy",
+     "league": "Serie A",
+     "event": "Lazio vs Atalanta",
+     "market": "Match Odds",
+     "runner": "Lazio",
+     "kickoff": "2026-12-06T14:00:00Z",
+     "confidence": 55,
+     "odds_seen": 2.05,
+     "min_odds": 1.84,
+     "track": "confidence"
+    }
+   ]
+  }
+ ]
 }
